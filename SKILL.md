@@ -7,10 +7,10 @@ quantSkills:
   repository_url: https://github.com/quantskills/skill-a1-lhb-tracking
   project_type: skill
   collection: factor-skills
-  license: GPL-3.0
+  license: GPL-3.0-only
   category: factor
   tags: [a-share, lhb, alpha-factor, event-driven, pandadata]
-  platforms: [claude-code, codex, openclaw, cursor]
+  platforms: [claude-code, codex, cursor, hermes, openclaw]
   language: zh-en
   status: active
   validation_level: verified
@@ -18,6 +18,7 @@ quantSkills:
   requires: [skill-pandadata-api]
   summary_zh: 用 pandadata 龙虎榜数据追踪席位胜率、盈亏比和次日溢价，生成事件驱动排序因子。
   summary_en: A-share LHB event-ranking factor using seat win rate, payoff, premium, and buy-size evidence from Pandadata.
+license: GPL-3.0-only
 ---
 
 ```json qsh-form
@@ -204,3 +205,7 @@ python scripts/validate_real_backtest.py --event-dir production/backtest_pandada
 - 重复主键数量为 0。
 - 回测结果包含 IC、Rank IC、ICIR、Rank ICIR、分组收益、胜率、夏普、最大回撤、换手率。
 - 文档明确区分“因子有效性验证”和“完整实盘策略收益”。
+
+## 运行与维护
+
+QuantSkills 发布维护者为 abgyjaguo。请保留完整仓库，按照 [运行说明](agents/portable-loader.md) 使用同一套脚本。数据来源、参数和适用假设见 [项目说明](README.md)。数据缺失、样本选择和交易成本会限制结论的适用范围。仅供研究与教育，使用前请核对数据授权与风险，不构成投资建议。
