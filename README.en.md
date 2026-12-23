@@ -2,20 +2,18 @@
 
 [简体中文](README.md)
 
-## Overview
-
-A股龙虎榜席位追踪因子开发、校验和回测 skill，基于 pandadata 龙虎榜、行情和交易日历数据生成事件驱动排序分数。Use when an agent needs to build, validate, explain, or backtest an A-share LHB event-driven alpha factor with IC, Rank IC, look-ahead checks, and QuantFlow review materials.
+Generates an event-ranking factor from Dragon-Tiger seat history, win rate, payoff, and next-session premium.
 
 ## Usage
 
-Read [SKILL.md](SKILL.md) before using this project. Keep the repository directory intact and follow the runtime-specific loader files included by the project.
+Read the [SKILL.md](SKILL.md) for the input schema, parameter choices, commands and expected outputs. Follow the examples in the [project guide](README.md) with data you are authorized to use. Verify timestamps, coverage, units and missing values before interpreting a result.
 
-## Scope and limitations
+## Limitations
 
-This is a QuantSkills community project. It is intended for research and education. Check the declared data sources, assumptions, parameters and limitations before use. It does not provide investment advice or guaranteed results.
+This community project supports research and education. Its results depend on data availability, assumptions and sample selection. Historical results cannot establish future returns. This is not investment advice.
 
-## Maintainer
+## Distribution and maintenance
 
-The repository contributors maintain the project. QuantSkills publication maintenance is performed by [abgyjaguo](https://github.com/abgyjaguo).
+This distribution uses [GPL-3.0-only](LICENSE). Third-party data and dependencies retain their own terms. The QuantSkills release is maintained by [abgyjaguo](https://github.com/abgyjaguo).
 
-Reviewed source commit: `a89b4a3d8ed7ffc4d8e3fabed44a92fd9c40f255`
+[Runtime instructions for Cursor, Claude Code, Codex, Hermes and OpenClaw](agents/portable-loader.md)

@@ -1,0 +1,20 @@
+metadata:
+  organization: QuantSkills
+  organization_url: https://github.com/quantskills
+  repository: skill-a1-lhb-tracking
+  repository_url: https://github.com/quantskills/skill-a1-lhb-tracking
+  project_type: skill
+  collection: 02.factor-generation
+  license: GPL-3.0-only
+  maintainer: abgyjaguo
+runtimes:
+  claude-code:
+    declaration: SKILL.md
+  codex:
+    declaration: SKILL.md
+  cursor:
+    declaration: SKILL.md
+  hermes:
+    declaration: SKILL.md
+  openclaw:
+    declaration: SKILL.md
